@@ -6,3 +6,4 @@ __pycache__/
 .qiskit/
 qiskit-ibm.json
 .vscode/
+*:Zone.Identifier
