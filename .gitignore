@@ -8,3 +8,6 @@ __pycache__/
 qiskit-ibm.json
 .vscode/
 *:Zone.Identifier
+*.egg-info/
+build/
+dist/
